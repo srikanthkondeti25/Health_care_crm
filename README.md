@@ -171,4 +171,4 @@ npm run dev
 -   **Polling**: Be cautious when decreasing polling intervals, as it may increase server load significantly under high concurrent user counts.
 
 ---
-© 2026 DigiGoPartner. All rights reserved.
+© 2026 Health_care_crm. All rights reserved.
