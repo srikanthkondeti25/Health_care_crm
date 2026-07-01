@@ -1,4 +1,4 @@
-# DigiGoPartner CRM Platform
+# Health_Care_CRM Platform
 
 ![Version](https://img.shields.io/badge/version-2.1.0-indigo)
 ![Stack](https://img.shields.io/badge/stack-React--Node--PostgreSQL-blue)
@@ -13,7 +13,7 @@ To maintain architectural integrity, developers must be aware of the following n
 
 | Context | Backend/Database Reference | Frontend/UI Branding |
 | :--- | :--- | :--- |
-| **Project Name** | `HealthCRM` / `healthcare_crm` | `DigiGoPartner` |
+| **Project Name** | `Health _care_CRM` / `healthcare_crm` |
 | **User Role** | `intern` | `Employee` / `Intern` |
 | **Groups** | `Group 1-5` (Legacy) | `Sales` & `Technical` |
 
@@ -93,7 +93,7 @@ The platform enforces a structured operations flow to ensure quality control:
 ## 📂 Folder Structure
 
 ```text
-digigo-care-partner/
+Health_care_crm/
 ├── backend/                # Express Server & API Logic
 │   ├── config/             # DB (PostgreSQL) & App Configs
 │   ├── middlewares/        # JWT Auth & Upload Middlewares
@@ -171,4 +171,4 @@ npm run dev
 -   **Polling**: Be cautious when decreasing polling intervals, as it may increase server load significantly under high concurrent user counts.
 
 ---
-© 2026 DigiGoPartner. All rights reserved.
+© 2026 Health_care_crm. All rights reserved.
